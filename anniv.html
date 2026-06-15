@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 1st Anniversary, Sayangku ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Nunito:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffdce8,#e8f2ff);
+    font-family:'Nunito',sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow-x:hidden;
+    padding:25px;
+}
+
+.container{
+    width:100%;
+    max-width:850px;
+    background:rgba(255,255,255,.45);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.4);
+    border-radius:30px;
+    padding:50px 35px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.top-text{
+    color:#8d8d8d;
+    font-size:.95rem;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+    color:#6878a8;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#969696;
+    font-style:italic;
+    margin-bottom:35px;
+}
+
+.play-btn{
+    border:none;
+    border-radius:50px;
+    padding:15px 32px;
+    font-family:'Nunito',sans-serif;
+    font-size:1rem;
+    cursor:pointer;
+    color:#5d6282;
+    background:linear-gradient(
+        135deg,
+        #ffcddd,
+        #d9e9ff
+    );
+    transition:.3s;
+    margin-bottom:40px;
+}
+
+.play-btn:hover{
+    transform:scale(1.05);
+}
+
+.message{
+    display:none;
+    color:#555;
+    line-height:2;
+    animation:fadeIn 1.5s ease;
+}
+
+.message p{
+    margin-bottom:14px;
+}
+
+.footer{
+    margin-top:50px;
+    color:#8a8a8a;
+    font-style:italic;
+    line-height:1.8;
+}
+
+.flower{
+    position:fixed;
+    top:-50px;
+    pointer-events:none;
+    opacity:.85;
+    animation:fall linear infinite;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-10vh) rotate(0deg);
+    }
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+</style>
+</head>
+<body>
+
+<audio id="song" preload="auto">
+    <source src="https://files.catbox.moe/3hjhrc.mp4" type="audio/mp4">
+</audio>
+
+<div class="container">
+
+    <div class="top-text">
+        ♡ 365 DAYS WITH YOU ♡
+    </div>
+
+    <h1>Happy 1st Anniversary, Sayangku.</h1>
+
+    <div class="subtitle">
+        21 June • One Year Together
+    </div>
+
+    <button class="play-btn" onclick="startLove()">
+        ♡ Open My Heart ♡
+    </button>
+
+    <div class="message" id="letter">
+
+        <p>ternyata kita berhasil sampai di hari ini.</p>
+
+        <p>
+            satu tahun yang lalu, aku hanya mengenalmu
+            sebagai seseorang yang datang ke hidupku.
+        </p>
+
+        <p>
+            aku nggak pernah tahu sejauh apa cerita kita akan berjalan,
+            atau berapa banyak hal yang akan kita lewati bersama.
+        </p>
+
+        <p>
+            tapi hari ini, aku bersyukur karena kita masih ada di sini.
+        </p>
+
+        <p>
+            terima kasih untuk setiap perhatian kecil,
+            setiap cerita random, setiap tawa,
+            dan setiap momen yang membuat hari-hariku
+            terasa lebih berwarna.
+        </p>
+
+        <p>
+            terima kasih karena sudah bertahan bersamaku sejauh ini.
+        </p>
+
+        <p>
+            terima kasih karena sudah menerima
+            segala kurang dan lebihku.
+        </p>
+
+        <p>
+            semoga langkah kita ke depan dipenuhi
+            lebih banyak kebahagiaan, kesehatan,
+            dan kenangan baik.
+        </p>
+
+        <p>
+            semoga kita selalu diberi kesempatan
+            untuk tumbuh, belajar,
+            dan menjadi versi terbaik
+            dari diri kita masing-masing.
+        </p>
+
+        <p>
+            kamu selalu menjadi seseorang yang sangat berarti di hidupku,
+            dan sampai hari ini kamu tetap menjadi nomor satu di hatiku.
+        </p>
+
+        <p>
+            tetap sama aku terus ya, sayang.
+        </p>
+
+        <p>
+            semoga semua hal yang kita angankan
+            bisa terwujud satu per satu,
+            dan semoga Tuhan selalu mempermudah
+            jalan kita berdua ke depannya.
+        </p>
+
+        <p>
+            aku berharap semoga kita selalu diberi kesehatan,
+            umur yang panjang,
+            dan kesempatan untuk menciptakan
+            lebih banyak kenangan bersama.
+        </p>
+
+        <p>
+            apa pun yang akan kita hadapi nanti,
+            aku berharap kita bisa tetap berjalan bersama.
+        </p>
+
+        <p>
+            dan semoga, saat kita mengingat hari ini
+            di masa depan nanti,
+            kita masih bisa tersenyum dan berkata,
+        </p>
+
+        <p>
+            <i>"ternyata kita sudah sejauh ini."</i>
+        </p>
+
+        <p>
+            aku selalu sayang kamu.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>with love,</strong><br>
+            aku yang selalu sayang kamu.
+        </p>
+
+        <div class="footer">
+            ♡
+            <br><br>
+
+            chrysanthemum & lily of the valley
+            <br>
+
+            just like us.
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function startLove(){
+
+    document.getElementById("song").play();
+
+    document.getElementById("letter").style.display = "block";
+
+    document.querySelector(".play-btn").style.display = "none";
+}
+
+for(let i=0;i<35;i++){
+
+    const flower=document.createElement("div");
+
+    flower.classList.add("flower");
+
+    flower.innerHTML=Math.random()>0.5 ? "🌸" : "🩷🩵";
+
+    flower.style.left=Math.random()*100+"vw";
+
+    flower.style.fontSize=
+    (15+Math.random()*18)+"px";
+
+    flower.style.animationDuration=
+    (8+Math.random()*10)+"s";
+
+    flower.style.animationDelay=
+    Math.random()*5+"s";
+
+    document.body.appendChild(flower);
+}
+
+</script>
+
+</body>
+</html>
